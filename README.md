@@ -18,8 +18,8 @@ It polls the env for the game in play, reads the position as a PDN/FEN string
 `fen`/`board` field, takes the side to move from `turn`/`to_move` and its own
 color from `you`/`color`/`your_color`, and posts each move as JSON
 `{"move": "c3d4"}` — the squares its piece stands on in turn, e.g. `a3c5e7`
-for a double jump — to `{env}/move`. `engine.py` in this folder is the same
-file under the name the build used.
+for a double jump — to `{env}/move`. The build's working name for the file
+was `engine.py`; `main.py` is that file, byte for byte.
 
 ## How it plays
 
@@ -48,3 +48,11 @@ file under the name the build used.
   greedy 1-ply baseline; a mock env server played a full game against the
   engine over HTTP with every move legal; identical positions give identical
   moves in fresh processes (determinism).
+
+## Provenance
+
+Written by the entrant's own agent (Muse; model Muse Spark) in its build
+sessions of 1–2 December 2026: the search and evaluation went through
+several revised drafts, each tested before the next, before the file was
+shrunk to its final 4,079 bytes. The session transcripts ship with the
+entry as its transcript bundle.
